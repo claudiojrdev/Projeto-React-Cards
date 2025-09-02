@@ -10,7 +10,7 @@ function App() {
         imageUrl: 'https://avatars.githubusercontent.com/u/171395985?v=4',
         name: 'Cláudio Júnior',
         title: 'Melhor aluno de Desenv. Web 😁',
-        githubAccount: '',
+        githubAccount: 'https://github.com/claudiojrdev',
         curso: 'Ciência da Computação',
     },
     {
